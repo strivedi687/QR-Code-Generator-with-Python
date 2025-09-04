@@ -1,0 +1,3 @@
+1. Python Install (https://www.python.org/downloads/)
+2. qrcode (pip install qrcode)
+3. VS Code (IDE optional)
